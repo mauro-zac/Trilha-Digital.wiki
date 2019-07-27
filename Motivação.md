@@ -1,4 +1,3 @@
-# Motivação
 
 `"Despite the growing number of STEM and engineering graduates, recruiting
 and developing digital talent remains a major challenge."` 
@@ -33,13 +32,22 @@ Complementam o quadro de referências as iniciativas de inúmeras Edtechs, muita
 A implantação da Trilha Digital deverá considerar estratégias explícitas para lidar com fatores limitantes e restrições típicas do contexto brasileiro como, por exemplo, as diferenças regionais, as deficiências de formação no ensino fundamental, a capacitação limitada dos professores, as expectativas de alunos e pais de alunos em relação a conteúdos, metodologia, ENEM e vestibular e as dificuldades de acesso à Internet em muitas localidades. As mudanças estabelecidas pela recente reforma do ensino médio (Lei 13.415 de 2017) e pelas diretrizes da BNCC de 2018 abrem uma janela de oportunidade para o Brasil.   
 
 [1] http://www.europarl.europa.eu/cmsdata/84195/Presentation%20Kirsti%20Lonka.pdf
+
 [2] Brynjolfsson E, McAfee A. The second machine age: Work, progress, and prosperity in a time of brilliant technologies. WW Norton & Company; 2014.
+
 [3] https://economia.estadao.com.br/noticias/geral,em-um-pais-com-desemprego-de-13-sobram-vagas-na-area-de-tecnologia,70002816007
+
 [4] A plataforma de perfis profissionais LinkedIn compila anualmente as competências mais valorizadas pelo mercado a partir de 50 mil diferentes competências declaradas por seus usuários em todo o mundo. https://learning.linkedin.com/blog/top-skills/the-skills-companies-need-most-in-2019--and-how-to-learn-them
+
 [5] Rudmik, T. R. Becoming Imaginal: Seeing and Creating the Future of Education. Geenius Publisher. Canada, 2013. http://imaginaleducation.com/profound-learning.html
+
 [6] http://olin.smartcatalogiq.com/en/2018-19/Catalog/Programs-of-Study-and-Degree-Requirements/Curriculum-Goals-and-Outcomes
+
 [7] As turmas de ensino médio (convencional e técnico) do SENAI em Pompéia formadas em 201
 7 e 2018 foram as primeiras a adotar integralmente o Profound Learning. Os resultados da escola no Enem nesses anos: Linguagens 565,4 e 655,2; Ciências Humanas 589,4 e 697,2; Ciências da Natureza 563,9 e 612,9; Matemática 595,5 e 677,0; Redação 680,0 e 789,6.
+
 [8] http://www.cieb.net.br/wp-content/uploads/2018/08/Mapeamento-de-Edtechs-FINAL.pdf
+
 [9] https://www.correiobraziliense.com.br/app/noticia/economia/2018/02/12/internas_economia,659339/edutechs-startups-de-educacao-comecam-a-transformar-o-ensino.shtml
+
 [10] https://blogs.worldbank.org/edutech/20-innovative-edtech-projects-around-world
