@@ -1,7 +1,7 @@
 
-`"Despite the growing number of STEM and engineering graduates, recruiting
-and developing digital talent remains a major challenge."` 
-`	McKinsey Brazil Digital Report 2019`
+> `"Despite the growing number of STEM and engineering graduates, recruiting
+> and developing digital talent remains a major challenge."` 
+> `	McKinsey Brazil Digital Report 2019`
 
 `"O que vimos no Brasil foi um pouco de falta de inovação e talvez não tantos engenheiros de software como gostaríamos de ver. E eu pudesse dar um conselho a qualquer um com papel de liderança no Brasil, seria: faça tudo que você puder, em termos de cultura, de dinheiro, de dar bolsas, até mesmo de garantir educação gratuita para engenheiros de software. Vocês precisam mudar isso."`
 `	Doug Leone, Sequoia Ventures 2019`
