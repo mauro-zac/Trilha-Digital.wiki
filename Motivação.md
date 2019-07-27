@@ -1,3 +1,4 @@
+![capa](https://github.com/mauro-zac/Trilha-Digital/blob/master/TrilhaDigitalCapa.jpg)
 
 > Despite the growing number of STEM and engineering graduates, recruiting
 > and developing digital talent remains a major challenge.
